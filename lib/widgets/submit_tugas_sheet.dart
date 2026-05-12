@@ -124,7 +124,7 @@ class _SubmitTugasSheetState extends State<SubmitTugasSheet> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Lengkapi data dengan gaya yang bersih dan lembut.',
+                  'Lengkapi data Produk.',
                   style: TextStyle(
                     fontSize: 13.5,
                     color: Colors.blueGrey.shade500,

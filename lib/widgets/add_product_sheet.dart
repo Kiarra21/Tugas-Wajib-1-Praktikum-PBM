@@ -112,7 +112,7 @@ class _AddProductSheetState extends State<AddProductSheet> {
                 ),
                 const SizedBox(height: 6),
                 Text(
-                  'Isi detail produk dengan tampilan yang lebih rapi.',
+                  'Tambah Produk Anda.',
                   style: TextStyle(
                     fontSize: 13.5,
                     color: Colors.blueGrey.shade500,
